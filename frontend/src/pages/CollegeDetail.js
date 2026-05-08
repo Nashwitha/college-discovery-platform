@@ -8,7 +8,7 @@ function CollegeDetail() {
   const [college, setCollege] = useState(null);
 
   useEffect(() => {
-    fetch(`http://localhost:5000/college/${id}`)
+    fetch(`https://college-discovery-platform-07ho.onrender.com/college/${id}`)
       .then((res) => res.json())
       .then((data) => setCollege(data));
   }, [id]);

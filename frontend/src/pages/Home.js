@@ -7,7 +7,7 @@ function Home() {
   const [search, setSearch] = useState("");
 
   useEffect(() => {
-    fetch("http://localhost:5000/colleges")
+    fetch("https://college-discovery-platform-07ho.onrender.com/colleges")
       .then((res) => res.json())
       .then((data) => setColleges(data));
   }, []);
