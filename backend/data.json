@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "IIT Madras",
+    "location": "Chennai",
+    "fees": 200000,
+    "rating": 4.9,
+    "courses": ["CSE", "ECE"],
+    "placements": "95%"
+  },
+  {
+    "id": 2,
+    "name": "NIT Trichy",
+    "location": "Tamil Nadu",
+    "fees": 150000,
+    "rating": 4.7,
+    "courses": ["Mechanical", "Civil"],
+    "placements": "90%"
+  },
+  {
+    "id": 3,
+    "name": "VIT Vellore",
+    "location": "Vellore",
+    "fees": 180000,
+    "rating": 4.5,
+    "courses": ["CSE", "EEE"],
+    "placements": "88%"
+  }
+]
